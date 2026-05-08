@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+hardhat/node_modules/
+
+# Hardhat build output
+hardhat/artifacts/
+hardhat/cache/
+hardhat/typechain-types/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+/tmp/
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
